@@ -2,6 +2,8 @@
 
 A read-only snapshot for a Linux Docker host. Find a stopped service, a stale backup or a nearly full filesystem before deciding what to investigate next.
 
+**Upgrading Uptime Kuma?** [Use the free v1 to v2 migration checklist](uptime-kuma-v1-to-v2.md) to plan a restore drill and test your alerts.
+
 ## First run
 
 Use Python 3.9+ and a Docker CLI with existing permission to read the local daemon at /var/run/docker.sock. No pip packages, account or remote reporting. Review health.py before running.
@@ -34,4 +36,13 @@ Run tests with `python3 -m unittest -v`. They use simulated Docker responses, lo
 
 ## Need continuous monitoring?
 
-This tool checks once. For traffic analytics and ongoing uptime alerts, see the optional [Atlas Analytics & Uptime Kit](https://whop.com/atlasdevtools/self-hosted-analytics-uptime-kit/). I sell the deployment files for $29 once. Hosting is separate.
+This checker runs once. For a walkthrough, read [how to diagnose a running container that doesn't answer](https://dev.to/bzucker4/docker-says-up-does-your-app-actually-answer-3nhg) or [how to verify a backup](https://dev.to/bzucker4/a-fresh-backup-file-can-still-fail-a-restore-here-are-three-checks-for-docker-hosts-1123).
+
+I sell two optional deployment kits. Both are one-time purchases for your own Linux server. Hosting and domain costs are separate.
+
+| If you want to… | Whop checkout |
+| --- | --- |
+| Track traffic and downtime with Umami, Uptime Kuma and pgAdmin | [Analytics & Uptime · $29](https://whop.com/checkout/plan_BuB4WZF4kimFO?utm_source=github&utm_medium=referral&utm_campaign=docker_ops&utm_content=checker_kit) |
+| Also monitor server metrics, route alerts and rehearse restores | [Self-Hosted Essentials · $59](https://whop.com/checkout/plan_eLapvZZyD639N?utm_source=github&utm_medium=referral&utm_campaign=docker_ops&utm_content=checker_bundle) |
+
+The bundle includes the $29 kit. You only need one purchase.
